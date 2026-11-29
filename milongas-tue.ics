@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Fusion Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261201T203000
 DTEND;TZID=Europe/Berlin:20261202T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-01-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Neo\nhttps://tangotuebingen.de
@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Fusion Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261208T203000
 DTEND;TZID=Europe/Berlin:20261209T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-08-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Neo\nhttps://tangotuebingen.de
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Klassische Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261204T203000
 DTEND;TZID=Europe/Berlin:20261205T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-04-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Traditionell\nhttps://tangotuebingen.de
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Klassische Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261211T203000
 DTEND;TZID=Europe/Berlin:20261212T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-11-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Traditionell\nhttps://tangotuebingen.de
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Milonga La Viruta
 DTSTART;TZID=Europe/Berlin:20261212T200000
 DTEND;TZID=Europe/Berlin:20261213T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-12-Milonga-La-Viruta@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
@@ -58,10 +58,21 @@ LOCATION:Tanz-Atelier\, Provenceweg 22\, 72072 Tübingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Milonga Mis Amores
+DTSTART;TZID=Europe/Berlin:20261202T190000
+DTEND;TZID=Europe/Berlin:20261202T230000
+DTSTAMP:20261129T201522Z
+UID:2026-12-02-Milonga-Mis-Amores@tangotuebingen.de
+SEQUENCE:0
+DESCRIPTION:DJ Anja – Traditionell\nhttps://tangotuebingen.de
+LOCATION:Encanto\, Bei den Pferdeställen 2\, 72072 Tübingen
+URL:https://tangotuebingen.de
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Milonga im Museum
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261220T000000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-19-Milonga-im-Museum@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ TBA – Traditionell\nhttps://tangotuebingen.de
@@ -72,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Practica im Hirsch
 DTSTART;TZID=Europe/Berlin:20261130T113000
 DTEND;TZID=Europe/Berlin:20261130T130000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-11-30-Practica-im-Hirsch@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -83,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Practica im Hirsch
 DTSTART;TZID=Europe/Berlin:20261207T113000
 DTEND;TZID=Europe/Berlin:20261207T130000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-07-Practica-im-Hirsch@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -94,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Practica im Hirsch
 DTSTART;TZID=Europe/Berlin:20261214T113000
 DTEND;TZID=Europe/Berlin:20261214T130000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-14-Practica-im-Hirsch@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -105,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
 DTSTART;TZID=Europe/Berlin:20261201T200000
 DTEND;TZID=Europe/Berlin:20261201T223000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-01-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
@@ -116,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
 DTSTART;TZID=Europe/Berlin:20261208T200000
 DTEND;TZID=Europe/Berlin:20261208T223000
-DTSTAMP:20261129T060913Z
+DTSTAMP:20261129T201522Z
 UID:2026-12-08-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
