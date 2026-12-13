@@ -4,20 +4,9 @@ PRODID:-//Tango Tübingen//Milonga//DE
 X-WR-CALNAME:Milongas Tübingen
 BEGIN:VEVENT
 SUMMARY:Fusion Milonga bei Tango Vision
-DTSTART;TZID=Europe/Berlin:20261208T203000
-DTEND;TZID=Europe/Berlin:20261209T000000
-DTSTAMP:20261206T062050Z
-UID:2026-12-08-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
-SEQUENCE:0
-DESCRIPTION:TBA – Neo\nhttps://tangotuebingen.de
-LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
-URL:https://tangotuebingen.de
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fusion Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261215T203000
 DTEND;TZID=Europe/Berlin:20261216T000000
-DTSTAMP:20261206T062050Z
+DTSTAMP:20261213T120834Z
 UID:2026-12-15-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Neo\nhttps://tangotuebingen.de
@@ -25,13 +14,13 @@ LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Klassische Milonga bei Tango Vision
-DTSTART;TZID=Europe/Berlin:20261211T203000
-DTEND;TZID=Europe/Berlin:20261212T000000
-DTSTAMP:20261206T062050Z
-UID:2026-12-11-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
+SUMMARY:Fusion Milonga bei Tango Vision
+DTSTART;TZID=Europe/Berlin:20261222T203000
+DTEND;TZID=Europe/Berlin:20261223T000000
+DTSTAMP:20261213T120834Z
+UID:2026-12-22-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
-DESCRIPTION:TBA – Traditionell\nhttps://tangotuebingen.de
+DESCRIPTION:TBA – Neo\nhttps://tangotuebingen.de
 LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
 URL:https://tangotuebingen.de
 END:VEVENT
@@ -39,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Klassische Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261218T203000
 DTEND;TZID=Europe/Berlin:20261219T000000
-DTSTAMP:20261206T062050Z
+DTSTAMP:20261213T120834Z
 UID:2026-12-18-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:TBA – Traditionell\nhttps://tangotuebingen.de
@@ -47,21 +36,21 @@ LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Milonga La Viruta
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261213T000000
-DTSTAMP:20261206T062050Z
-UID:2026-12-12-Milonga-La-Viruta@tangotuebingen.de
+SUMMARY:Klassische Milonga bei Tango Vision
+DTSTART;TZID=Europe/Berlin:20261225T203000
+DTEND;TZID=Europe/Berlin:20261226T000000
+DTSTAMP:20261213T120834Z
+UID:2026-12-25-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
-DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
-LOCATION:Tanz-Atelier\, Provenceweg 22\, 72072 Tübingen
+DESCRIPTION:TBA – Traditionell\nhttps://tangotuebingen.de
+LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Milonga im Museum
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261220T000000
-DTSTAMP:20261206T062050Z
+DTSTAMP:20261213T120834Z
 UID:2026-12-19-Milonga-im-Museum@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ TBA – Traditionell\nhttps://tangotuebingen.de
@@ -70,20 +59,9 @@ URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Practica im Hirsch
-DTSTART;TZID=Europe/Berlin:20261207T113000
-DTEND;TZID=Europe/Berlin:20261207T130000
-DTSTAMP:20261206T062050Z
-UID:2026-12-07-Practica-im-Hirsch@tangotuebingen.de
-SEQUENCE:0
-DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
-LOCATION:Hirsch Begegnungsstätte\, Hirschgasse 9\, 72070 Tübingen
-URL:https://tangotuebingen.de
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Practica im Hirsch
 DTSTART;TZID=Europe/Berlin:20261214T113000
 DTEND;TZID=Europe/Berlin:20261214T130000
-DTSTAMP:20261206T062050Z
+DTSTAMP:20261213T120834Z
 UID:2026-12-14-Practica-im-Hirsch@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -94,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Practica im Hirsch
 DTSTART;TZID=Europe/Berlin:20261221T113000
 DTEND;TZID=Europe/Berlin:20261221T130000
-DTSTAMP:20261206T062050Z
+DTSTAMP:20261213T120834Z
 UID:2026-12-21-Practica-im-Hirsch@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -102,11 +80,22 @@ LOCATION:Hirsch Begegnungsstätte\, Hirschgasse 9\, 72070 Tübingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Practica im Hirsch
+DTSTART;TZID=Europe/Berlin:20261228T113000
+DTEND;TZID=Europe/Berlin:20261228T130000
+DTSTAMP:20261213T120834Z
+UID:2026-12-28-Practica-im-Hirsch@tangotuebingen.de
+SEQUENCE:0
+DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
+LOCATION:Hirsch Begegnungsstätte\, Hirschgasse 9\, 72070 Tübingen
+URL:https://tangotuebingen.de
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
-DTSTART;TZID=Europe/Berlin:20261208T200000
-DTEND;TZID=Europe/Berlin:20261208T223000
-DTSTAMP:20261206T062050Z
-UID:2026-12-08-Practica-und-Schritt-der-Woche@tangotuebingen.de
+DTSTART;TZID=Europe/Berlin:20261215T200000
+DTEND;TZID=Europe/Berlin:20261215T223000
+DTSTAMP:20261213T120834Z
+UID:2026-12-15-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
 LOCATION:Weilheimer Kneiple\, Alte Landstraße 36\, 72072 Tübingen
@@ -114,10 +103,10 @@ URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
-DTSTART;TZID=Europe/Berlin:20261215T200000
-DTEND;TZID=Europe/Berlin:20261215T223000
-DTSTAMP:20261206T062050Z
-UID:2026-12-15-Practica-und-Schritt-der-Woche@tangotuebingen.de
+DTSTART;TZID=Europe/Berlin:20261222T200000
+DTEND;TZID=Europe/Berlin:20261222T223000
+DTSTAMP:20261213T120834Z
+UID:2026-12-22-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
 LOCATION:Weilheimer Kneiple\, Alte Landstraße 36\, 72072 Tübingen
