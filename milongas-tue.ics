@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Fusion Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261229T203000
 DTEND;TZID=Europe/Berlin:20261230T000000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2026-12-29-Fusion-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Martina – Neo\nhttps://tangotuebingen.de
@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Klassische Milonga bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261222T203000
 DTEND;TZID=Europe/Berlin:20261223T000000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2026-12-22-Klassische-Milonga-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Jonas Maria – Traditionell\nhttps://tangotuebingen.de
@@ -25,10 +25,21 @@ LOCATION:Tango Vision\, Wörthstraße 55\, 72764 Reutlingen
 URL:https://tangotuebingen.de
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Konzert und Milonga mit Mujeres
+DTSTART;TZID=Europe/Berlin:20270124T180000
+DTEND;TZID=Europe/Berlin:20270124T220000
+DTSTAMP:20261222T195438Z
+UID:2027-01-24-Konzert-und-Milonga-mit-Mujeres@tangotuebingen.de
+SEQUENCE:0
+DESCRIPTION:– – –\nhttps://tangotuebingen.de
+LOCATION:Sudhaus Saal\, Hechinger Straße 203\, 72072 Tübingen
+URL:https://tangotuebingen.de
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Milonga La Viruta
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270110T000000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2027-01-09-Milonga-La-Viruta@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
@@ -39,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
 DTSTART;TZID=Europe/Berlin:20261222T200000
 DTEND;TZID=Europe/Berlin:20261222T223000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2026-12-22-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
@@ -50,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Practica und Schritt der Woche
 DTSTART;TZID=Europe/Berlin:20261229T200000
 DTEND;TZID=Europe/Berlin:20261229T223000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2026-12-29-Practica-und-Schritt-der-Woche@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Urban – Traditionell\nhttps://tangotuebingen.de
@@ -61,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Practica über der Kornlume
 DTSTART;TZID=Europe/Berlin:20270111T113000
 DTEND;TZID=Europe/Berlin:20270111T130000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2027-01-11-Practica-ber-der-Kornlume@tangotuebingen.de
 SEQUENCE:1
 DESCRIPTION:– – Gemischt\nhttps://tangotuebingen.de
@@ -72,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Silvesterfest bei Tango Vision
 DTSTART;TZID=Europe/Berlin:20261231T193000
 DTEND;TZID=Europe/Berlin:20270101T000000
-DTSTAMP:20261220T035943Z
+DTSTAMP:20261222T195438Z
 UID:2026-12-31-Silvesterfest-bei-Tango-Vision@tangotuebingen.de
 SEQUENCE:0
 DESCRIPTION:DJ Hans-Jürgen\, Francisco & Elmar – Traditionell\nhttps://
