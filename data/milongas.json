@@ -251,6 +251,27 @@
     "description": null,
     "published": false
   },
+    {
+    "title": "Konzert und Milonga mit Mujeres",
+    "date": "2027-01-24",
+    "dj": "–",
+    "style": "–",
+    "start_time": "18:00",
+    "end_time": "22:00",
+    "venue": "Sudhaus Saal",
+    "street": "Hechinger Straße",
+    "house_number": "203",
+    "postal_code": "72072",
+    "city": "Tübingen",
+    "organizer": null,
+    "organizer_url": null,
+    "price": null,
+    "currency": "EUR",
+    "event_type": "Milonga",
+    "url": "https://www.sudhaus-tuebingen.de/programm/details/mujeres.html",
+    "description": null,
+    "published": true
+  },
   {
     "title": "Practica über der Kornblume",
     "date": "2027-01-04",
